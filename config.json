@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartvync",
+        "uuid": 6291972,
+        "checksum": "npoizs"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "production"
+    }
+}
